@@ -1,0 +1,4 @@
+#!/bin/sh
+killall -9 cfprefsd
+killall -9 SpringBoard
+exit 0

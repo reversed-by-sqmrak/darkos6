@@ -1,0 +1,10 @@
+Package: com.example.darkos6
+Name: DarkOS6
+Version: 0.0.14
+Architecture: iphoneos-arm
+Description: Глобальная темная тема для iOS 6.
+Maintainer: maintainer@example.com
+Author: maintainer@example.com
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.0)
+Recommends: preferenceloader
